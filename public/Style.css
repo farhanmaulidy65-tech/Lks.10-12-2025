@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(227, 227, 227);
+}
+
+.sidebar {
+    width: 210px;
+    position: fixed;
+    background-color:rgb(190, 190, 190);
+    height: 110vh;
+}
+
+.logo{
+    margin: 1rem;
+    font-size: 16px;
+}
+
+.main{
+    margin-left: 200px;
+    padding: 2rem;
+}
+
+ #Menu {
+    border: none;
+    border-radius: 1rem;
+    padding: 8px;
+    margin: 1rem;
+    background-color: rgb(155, 155, 155);
+}
+
+#menu:hover{
+    cursor: pointer;
+}
+
+.Hero-Section{
+    padding: 1rem;
+}
+
+.Hero-Section h2{
+    font-size: 35px;
+
+}
+
+.Hero-Section h4{
+    font-size: 18px;
+}
+
+.Hero-Section a {
+    color: black;
+    text-decoration: none;
+    border: 1px solid #000;
+    border: none;
+    background-color: rgb(158, 158, 158);
+    border-radius: 8px;
+    padding: 2px;
+    margin-top: 1rem;
+}
+
+.keahlian-grid{
+    padding: 1rem;
+}
+
+.card{
+    border: 1px solid black;
+    border: none;
+    background-color: rgb(158, 158, 158);
+    border-radius: 1rem;
+    padding: 10px;
+    margin-top: 2rem;
+}
+
+.keahlian-grid button{
+    border: 1px solid #000;
+    border: none;
+    background-color: rgb(118, 118, 118);
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: .6rem;
+    cursor: pointer;
+    transition: .4s;
+    width: 100%;
+}
+
+.keahlian-grid button:hover {
+    transform: scale(108%);
+}
+
+.artikel{
+    padding: 1rem;
+}
+
+footer{
+    padding: 1rem;
+    background-color: rgb(163, 163, 163);
+    font-size: 12px;
+    border-radius: 1rem;
+}
+
+@media (max-width: 425px){
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color:rgb(190, 190, 190);
+}
+
+.sidebar {
+    width: 150px;
+    position: fixed;
+    background-color:rgb(137, 137, 137);    
+    height: 110vh;
+}
+
+.logo{
+    margin: 10px;
+}
+
+.main{
+    margin-left: 150px;
+    padding: 2rem;
+}
+
+ #Menu {
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 6px;
+    background-color: rgb(155, 155, 155);
+}
+
+.Hero-Section{
+    padding: 1rem;
+}
+
+.Hero-Section h2{
+    font-size: 20px;
+
+}
+
+.Hero-Section h4{
+    font-size: 13px;
+}
+
+.Hero-Section a {
+    color: black;
+    text-decoration: none;
+    border: 1px solid #000;
+    border: none;
+    background-color: rgb(158, 158, 158);
+    border-radius: 8px;
+    padding: 2px;
+    margin-top: 1rem;
+}
+
+.keahlian-grid{
+    padding: 1rem;
+}
+
+.card{
+    border: 1px solid black;
+    border: none;
+    background-color: rgb(158, 158, 158);
+    border-radius: 1rem;
+    padding: 10px;
+    margin-top: 2rem;
+}
+
+.keahlian-grid button{
+    border: 1px solid #000;
+    border: none;
+    background-color: rgb(118, 118, 118);
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: .6rem;
+    width: 100%;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.keahlian-grid button:hover {
+    transform: scale(108%);
+}
+
+.artikel{
+    padding: 1rem;
+}
+
+footer{
+    padding: 1rem;
+    background-color: rgb(163, 163, 163);
+    font-size: 12px;
+    border-radius: 1rem;
+}
+}
+
+
+@media (max-width: 768){
+
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color:rgb(190, 190, 190);
+}
+
+.sidebar {
+    width: 150px;
+    position: fixed;
+    background-color:rgb(137, 137, 137);
+    height: 110vh;
+}
+
+.logo{
+    margin: 10px;
+}
+
+.main{
+    margin-left: 150px;
+    padding: 2rem;
+}
+
+ #Menu {
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 6px;
+    background-color: rgb(155, 155, 155);
+}
+
+.Hero-Section{
+    padding: 1rem;
+}
+
+.Hero-Section h2{
+    font-size: 20px;
+
+}
+
+.Hero-Section h4{
+    font-size: 13px;
+}
+
+.Hero-Section a {
+    color: black;
+    text-decoration: none;
+    border: 1px solid #000;
+    border: none;
+    background-color: rgb(158, 158, 158);
+    border-radius: 8px;
+    padding: 2px;
+    margin-top: 1rem;
+}
+
+.keahlian-grid{
+    padding: 1rem;
+}
+
+.card{
+    border: 1px solid black;
+    border: none;
+    background-color: rgb(158, 158, 158);
+    border-radius: 1rem;
+    padding: 10px;
+    margin-top: 2rem;
+}
+
+.keahlian-grid button{
+    border: 1px solid #000;
+    border: none;
+    background-color: rgb(118, 118, 118);
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: .6rem;
+    width: 100%;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.keahlian-grid button:hover{
+    transform: scale(108%);
+}
+
+.artikel{
+    padding: 1rem;
+}
+
+footer{
+    padding: 1rem;
+    background-color: rgb(163, 163, 163);
+    font-size: 12px;
+    border-radius: 1rem;
+}
+}
